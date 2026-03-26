@@ -1,0 +1,37 @@
+
+> lms-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 561ms
+
+○ Compiling / ...
+ GET / 200 in 4.9s (next.js: 4.5s, application-code: 392ms)
+○ Compiling /dashboard ...
+ GET /dashboard 200 in 4.2s (next.js: 4.1s, application-code: 70ms)
+[browser] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[browser] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET /calendar 200 in 821ms (next.js: 771ms, application-code: 50ms)
+ GET /chapters 200 in 818ms (next.js: 778ms, application-code: 39ms)
+ GET / 200 in 89ms (next.js: 6ms, application-code: 83ms)
+ GET /dashboard 200 in 54ms (next.js: 4ms, application-code: 50ms)
+[browser] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[browser] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET /calendar 200 in 46ms (next.js: 3ms, application-code: 43ms)
+ GET /chapters 200 in 37ms (next.js: 3ms, application-code: 34ms)
+ GET /projects 200 in 649ms (next.js: 609ms, application-code: 40ms)
+✓ Compiled in 110ms
